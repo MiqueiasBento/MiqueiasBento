@@ -7,7 +7,7 @@ Desenvolvedor full stack e graduando em Engenharia de Software na UFC. Construç
 - **FIOCRUZ:** bolsista de PIBITI, atuando como engenheiro de software e desenvolvendo um sistema de saúde digital. Atuação desde requisitos, modelagens, gerenciamento de atividades e desenvolvimento com foco backend.
 - **AvanteTech Jr.:** coordenador de projetos e desenvolvedor, com experiência em quatro diferentes projetos de clientes externos e gestão equipe, atuação do levantamento de requisitos à entrega técnica.
 
-**Habilidades**
+---
 
 - **Backend**: Java e Spring Boot, Express.js e TypeScript, Python e FastAPI.  
 - **Arquitetura:** Microsserviços, DDD, Event-Driven Architecture, C4 Model, Princípios SOLID, Clean Architecture.  
